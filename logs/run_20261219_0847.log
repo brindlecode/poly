@@ -1,18 +1,18 @@
 [CHECK] No open positions.
 
 ======================================================================
-POLYMARKET SCANNER - 2026-11-08 20:55 UTC
+POLYMARKET SCANNER - 2026-12-19 08:47 UTC
 ======================================================================
 
 Phase 1: Survival | Equity: $2.74 | Cash: $2.74
 Open positions: 0/6
 
 Fetching active markets...
-Found 72 tradeable markets
-Categories: {'sports': 34, 'other': 27, 'geopolitics': 5, 'politics': 3, 'crypto': 2, 'esports': 1}
+Found 59 tradeable markets
+Categories: {'other': 16, 'crypto': 16, 'sports': 10, 'politics': 5, 'geopolitics': 4, 'entertainment': 4, 'esports': 4}
 
 Running strategies...
-Raw signals found: 30
+Raw signals found: 22
 Actionable signals: 0
 ======================================================================
 POLYMARKET PAPER TRADING - PORTFOLIO SUMMARY
