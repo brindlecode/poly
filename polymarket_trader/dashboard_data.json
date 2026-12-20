@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T08:54:03.519262+00:00",
+  "last_updated": "2026-12-20T12:55:45.821337+00:00",
   "summary": {
     "equity": 2.74,
     "cash": 2.74,
@@ -15,7 +15,7 @@
     "peak_equity": 30.0,
     "max_drawdown_pct": 91.57,
     "open_positions": 0,
-    "days_active": 271
+    "days_active": 272
   },
   "positions": [],
   "equity_curve": [
@@ -14344,7 +14344,11 @@
       "equity": 2.74
     },
     {
-      "timestamp": "2026-12-20T08:54:03.519231+00:00",
+      "timestamp": "2026-12-20T12:55:45.715899+00:00",
+      "equity": 2.74
+    },
+    {
+      "timestamp": "2026-12-20T12:55:45.821298+00:00",
       "equity": 2.74
     }
   ],
